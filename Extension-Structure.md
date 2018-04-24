@@ -1,25 +1,35 @@
 # Extension Structure
 
-- myextension
--- config
--- libraries
--- ext.json
--- clean-data.php
+> extension structure for your new extension
 
+### A typical top-level directory layout
+
+    . myextension
+    ├── config
+    ├── libraries
+    ├── ext.json 
+    ├── myextension.php    
+    └── README.md
 
 
 on ext.json 
 
 ```json
 {
-	"name" : "demo mode clean data",
-	"description" : "demo mode clean data you can refresh data from fresh cicool application ",
-	"type" : "page",
-    "version" : "1.0",
-    "author" : "cicool",
-    "regid" : "cicool-demo-mode-clean-data",
+	"name" : "my extension",           
+	"description" : "my extension",
+	"type" : "page",                  
+        "version" : "1.0",                
+        "author" : "cicool",             
+        "regid" : "myextension",          
+        "routes" : [
+		"administrator/page/(:any)" define multiple routes
+	],
 	"loader" : [
-		"clean-data.php"
+		"myextension.php"         # register file for first loader on your extension you can define multiple files for loader
 	]
 }
 ```
+
+# type for extension like page, crud, rest for groupping
+# regid must same like your extension folder name and must unique
