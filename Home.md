@@ -11,7 +11,7 @@ for now provides various functions for such purposes
 ```php
 app()->load->library('cc_html');
 ```
-you can load library from application/libraries or myextension/libraries
+you can load library from `application/libraries` or `myextension/libraries`
 
 ### function for register script file
 ```php
