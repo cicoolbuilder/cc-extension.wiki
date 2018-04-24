@@ -5,9 +5,9 @@
 * [Extension Structure](https://github.com/cicoolbuilder/cc-extension/wiki/Extension-Structure)
 
 
-untuk saat ini menyediakan berbagai fungsi untuk keperluan seperti 
+for now provides various functions for such purposes
 
-### fungsi for load library 
+### function for load library 
 > `app()->load->library('cc_html');` 
 // you can load library from application/libraries or myextension/libraries
 
