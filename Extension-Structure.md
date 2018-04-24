@@ -26,7 +26,7 @@ on ext.json
 		"administrator/page/(:any)" 
 	],
 	"loader" : [
-		"myextension.php"          files for loader
+		"myextension.php" 
 	]
 }
 ```
