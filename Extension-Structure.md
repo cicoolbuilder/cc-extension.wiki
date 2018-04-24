@@ -31,7 +31,10 @@ on ext.json
 }
 ```
 
-> type for extension like page, crud, rest for groupping
-> regid must same like your extension folder name and must unique
-> routes is optional extension will be run on specific routes you can define multiple routes
-> register file for first loader on your extension you can define multiple
+> **type** for extension like page, crud, rest for groupping
+>
+> **regid* *must same like your extension folder name and must unique
+>
+> **routes** is optional extension will be run on specific routes you can define multiple routes
+>
+> **register** file for first loader on your extension you can define multiple
