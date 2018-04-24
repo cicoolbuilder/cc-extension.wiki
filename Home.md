@@ -14,3 +14,5 @@ for now provides various functions for such purposes
 ### function for register script file
 > `app()->cc_html->registerScriptFile('alert("hello")', "script");` 
 // you can fill parameter 2 to file if you load javascript resorce from url 
+>
+> `app()->cc_html->registerScriptFile('http://example.com/js/script.js', "file");` 
