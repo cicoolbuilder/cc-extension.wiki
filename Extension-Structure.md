@@ -1,5 +1,3 @@
-# Extension Structure
-
 > extension structure for your new extension
 
 ### A typical top-level directory layout
