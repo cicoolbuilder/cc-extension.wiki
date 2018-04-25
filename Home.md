@@ -50,3 +50,36 @@ cicool()->addMenu(cicool()::ADMIN_SIDEBAR_MENU, [
 ```
 
 `menu_type_id` can filled `cicool()::TYPE_MENU` or `cicool()::TYPE_LABEL`
+
+
+### function for option
+
+#### add option
+```
+cicool()->addOption($option_name, $option_value)
+```
+return `boolean`
+
+#### get option
+```
+cicool()->getOption($option_name, $default)
+```
+return option value if not exist retur default parameter
+
+#### set option
+```
+cicool()->setOption($option_name, $option_value)
+```
+return `boolean` if not exist option will be insert new data 
+
+#### delete option
+```
+cicool()->deleteOption($option_name)
+```
+return boolean 
+
+#### option exists
+```
+cicool()->optionExists($option_name)
+```
+if not exist return is `false`, if exists return option value
